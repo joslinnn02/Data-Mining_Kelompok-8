@@ -36,17 +36,17 @@ Penelitian ini bersifat komparatif terapan dengan tahapan berikut:
 ## Struktur Direktori
 
 ```text
-Kelompok_X_HAC_Stunting/
+Kelompok_8_HAC_Stunting/
 ├── README.md
 ├── requirements.txt
-├── eksperimen_1.ipynb                    # Seluruh pipeline: EDA, cleaning, agregasi, K-Means baseline, HAC
-├── 2024.xlsx                             # Dataset mentah (31.740 baris, 17 atribut)
+├── eksperimen_1.ipynb                  
+├── 2024.xlsx                           
 └── hasil/
-    ├── Dataset_Cleaned.xlsx              # Data individu setelah pembersihan
-    ├── Dataset_Agregasi_Posyandu.xlsx    # 553 Posyandu hasil agregasi (9 fitur)
-    ├── Evaluasi_Baseline_KMeans.xlsx     # Evaluasi K-Means (baseline kontrol), K = 2..10
-    ├── Evaluasi_HAC.xlsx                 # Evaluasi 3 linkage x K = 2..10
-    └── Profil_Klaster_Ward.xlsx          # Profil klaster Ward K = 2
+    ├── Dataset_Cleaned.xlsx             
+    ├── Dataset_Agregasi_Posyandu.xlsx    
+    ├── Evaluasi_Baseline_KMeans.xlsx    
+    ├── Evaluasi_HAC.xlsx               
+    └── Profil_Klaster_Ward.xlsx          
 ```
 
 Catatan: notebook menulis seluruh file keluaran ke direktori kerja. Pindahkan file `.xlsx` hasil ke folder `hasil/` jika ingin menyusun struktur seperti di atas.
